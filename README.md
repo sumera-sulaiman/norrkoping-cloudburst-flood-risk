@@ -2,7 +2,7 @@
 
 Which schools, preschools, care homes and clinics in Norrköping could see water around them during a heavy cloudburst? I mapped 221 public facilities in QGIS and checked them against a cloudburst flood map of central Norrköping and the Motala ström river flood zones.
 
-![Cloudburst flood risk map of Norrköping](images/norrkoping_flood_risk_map.png)
+![Cloudburst flood risk map of Norrköping](images/Norrkoping_flood_risk_map.png)
 
 ## Key findings
 
@@ -25,7 +25,7 @@ Which schools, preschools, care homes and clinics in Norrköping could see water
 
 | File | What it is |
 |---|---|
-| `images/norrkoping_flood_risk_map.png` | The final map |
+| `images/Norrkoping_flood_risk_map.png` | The final map |
 | `data/facilities_cloudburst_depth.csv` | Results table, one row per facility, showing whether it is inside the cloudburst model area, its maximum water depth and its depth class |
 | `data/facilities_cloudburst_depth.geojson` | The same results as a map layer. Click it on GitHub to see an interactive map. |
 | `qgis/Norrkoping_flood_risk.qgz` | My QGIS project file |
